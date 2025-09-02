@@ -1,10 +1,11 @@
-import FormulirPendaftaran from './Formulir pendaftaran/FormulirPendaftaran.jsx';
+
+import AplikasiCuaca from './Aplikasi Cuaca/aplikasi cuaca.jsx';
 import './App.css';
 
 function App() {
   return (
-    <div style={{ padding: 24 }}>
-      <FormulirPendaftaran />
+    <div style={{ minHeight: '100vh', background: '#f8fafc' }}>
+      <AplikasiCuaca />
     </div>
   );
 }
